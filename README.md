@@ -23,7 +23,7 @@ Automatizar y verificar tres funcionalidades:
 - Tener Google Chrome instalado.
 - Tener conexión a Internet para acceder a SauceDemo e instalar dependencias.
 
-Selenium 4 utiliza Selenium Manager para gestionar el controlador de Chrome automáticamente en instalaciones compatibles.
+El proyecto utiliza ChromeDriver para controlar Google Chrome. En instalaciones compatibles, Selenium Manager puede gestionar el controlador automáticamente. Si existen restricciones del sistema, puede configurarse un controlador manual.
 
 ## Instalación
 
