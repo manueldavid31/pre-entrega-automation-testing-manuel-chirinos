@@ -4,11 +4,12 @@ Proyecto de automatización de pruebas sobre [SauceDemo](https://www.saucedemo.c
 
 ## Objetivo
 
-Automatizar y verificar tres funcionalidades:
-1. Inicio de sesión exitoso.
-2. Visualización del catálogo de productos.
-3. Incorporación de un producto al carrito y verificación de su presencia.
+Automatizar y verificar cuatro funcionalidades de SauceDemo:
 
+1. Inicio de sesión exitoso.
+2. Visualización del catálogo de productos y sus elementos principales.
+3. Incorporación de un producto al carrito y verificación de su presencia.
+4. Ordenamiento alfabético de los productos de A a Z.
 ## Tecnologías
 
 - Python 3.10 o superior
