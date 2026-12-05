@@ -1,0 +1,21 @@
+2026-12-05 00:07:16,795 - INFO - Login exitoso y página Products visible.
+2026-12-05 00:07:21,440 - INFO - Primer producto: Sauce Labs Backpack - $29.99
+2026-12-05 00:07:26,404 - ERROR - Falló test_agregar_producto_al_carrito. Captura guardada en reports\evidencias\test_agregar_producto_al_carrito.png
+2026-12-05 00:10:30,454 - INFO - Login exitoso y página Products visible.
+2026-12-05 00:10:35,205 - INFO - Primer producto: Sauce Labs Backpack - $29.99
+2026-12-05 00:10:40,058 - INFO - Producto agregado y verificado en el carrito: Sauce Labs Backpack
+2026-12-05 00:38:51,492 - INFO - Login exitoso y página Products visible.
+2026-12-05 00:38:56,166 - INFO - Primer producto: Sauce Labs Backpack - $29.99
+2026-12-05 00:39:01,339 - INFO - Producto agregado y verificado en el carrito: Sauce Labs Backpack
+2026-12-05 00:43:11,357 - INFO - Login exitoso y página Products visible.
+2026-12-05 00:43:16,043 - INFO - Primer producto: Sauce Labs Backpack - $29.99
+2026-12-05 00:43:21,153 - INFO - Producto agregado y verificado en el carrito: Sauce Labs Backpack
+2026-12-05 00:43:25,881 - INFO - Catálogo ordenado alfabéticamente de A a Z.
+2026-12-05 00:51:18,159 - INFO - Login exitoso y página Products visible.
+2026-12-05 00:51:22,771 - INFO - Primer producto: Sauce Labs Backpack - $29.99
+2026-12-05 00:51:28,211 - INFO - Producto agregado y verificado en el carrito: Sauce Labs Backpack
+2026-12-05 00:51:32,868 - INFO - Catálogo ordenado alfabéticamente de A a Z.
+2026-12-05 00:52:45,888 - INFO - Login exitoso y página Products visible.
+2026-12-05 00:52:50,589 - INFO - Primer producto: Sauce Labs Backpack - $29.99
+2026-12-05 00:52:55,292 - INFO - Producto agregado y verificado en el carrito: Sauce Labs Backpack
+2026-12-05 00:53:00,118 - INFO - Catálogo ordenado alfabéticamente de A a Z.

@@ -15,6 +15,7 @@ def test_login_exitoso(driver):
 
     assert "/inventory.html" in driver.current_url
     assert driver.find_element(By.CLASS_NAME, "title").text == "Products"
+    assert driver.find_element(By.CLASS_NAME, "app_logo").text == "Swag Labs"
     logging.info("Login exitoso y página Products visible.")
 
 
