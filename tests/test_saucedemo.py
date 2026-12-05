@@ -1,7 +1,7 @@
 """Pruebas automatizadas de SauceDemo."""
 
 import logging
-
+from selenium.webdriver.support.ui import Select
 from selenium.webdriver.common.by import By
 from selenium.webdriver.support import expected_conditions as EC
 from selenium.webdriver.support.ui import WebDriverWait
@@ -73,3 +73,36 @@ def test_agregar_producto_al_carrito(driver):
     assert nombre_carrito == nombre
 
     logging.info("Producto agregado y verificado en el carrito: %s", nombre)
+def test_ordenar_productos_alfabeticamente(driver):
+    """Comprueba que el catálogo pueda ordenarse de A a Z."""
+    iniciar_sesion(driver)
+
+    espera = WebDriverWait(driver, 15)
+
+    selector = espera.until(
+        EC.visibility_of_element_located(
+            (By.CLASS_NAME, "product_sort_container")
+        )
+    )
+
+    Select(selector).select_by_value("az")
+
+    espera.until(
+        lambda d: d.find_elements(By.CLASS_NAME, "inventory_item_name")[0].text
+        == sorted(
+            e.text for e in d.find_elements(
+                By.CLASS_NAME, "inventory_item_name"
+            )
+        )[0]
+    )
+
+    nombres = [
+        elemento.text
+        for elemento in driver.find_elements(
+            By.CLASS_NAME, "inventory_item_name"
+        )
+    ]
+
+    assert nombres == sorted(nombres)
+
+    logging.info("Catálogo ordenado alfabéticamente de A a Z.")
